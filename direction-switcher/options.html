@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Direction Switcher Settings</title>
+  <style>
+    body { font-family: system-ui, sans-serif; padding: 24px; max-width: 520px; }
+    label { display: flex; gap: 10px; align-items: flex-start; margin: 16px 0; line-height: 1.4; }
+    small { color: #666; display: block; }
+  </style>
+</head>
+<body>
+  <h2>Direction Switcher Settings</h2>
+
+  <label>
+    <input type="checkbox" id="enableShortcut">
+    <span>
+      Enable Ctrl+Shift shortcut
+      <small>Hover an element, then press Left Ctrl+Shift for LTR or Right Ctrl+Shift for RTL.</small>
+    </span>
+  </label>
+
+  <label>
+    <input type="checkbox" id="allowTextAreas">
+    <span>
+      Allow changes in text areas and input fields
+      <small>Off by default, so typing areas are never affected by accident.</small>
+    </span>
+  </label>
+
+  <script src="options.js"></script>
+</body>
+</html>
