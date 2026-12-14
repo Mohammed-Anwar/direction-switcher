@@ -1,8 +1,8 @@
 {
   "manifest_version": 3,
   "name": "Element Direction Switcher",
-  "version": "2.0",
-  "description": "Flip element text direction via right-click or Ctrl+Shift shortcuts.",
+  "version": "3.0",
+  "description": "Change text direction, hide elements, highlight elements, and change grid layouts from the right-click menu or keyboard shortcuts.",
   "permissions": ["contextMenus", "storage"],
   "background": {
     "service_worker": "background.js"

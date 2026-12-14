@@ -4,29 +4,40 @@
   <meta charset="UTF-8">
   <title>Direction Switcher Settings</title>
   <style>
-    body { font-family: system-ui, sans-serif; padding: 24px; max-width: 520px; }
-    label { display: flex; gap: 10px; align-items: flex-start; margin: 16px 0; line-height: 1.4; }
-    small { color: #666; display: block; }
+    body { font-family: system-ui, sans-serif; padding: 24px; max-width: 700px; color: #222; }
+    h2 { margin-top: 0; }
+    h3 { margin-top: 28px; border-bottom: 1px solid #ddd; padding-bottom: 6px; }
+    .row { display: grid; grid-template-columns: 24px 1fr 190px auto; gap: 12px; align-items: center; margin: 14px 0; }
+    .row small { display: block; color: #666; margin-top: 3px; line-height: 1.4; }
+    input.combo { width: 100%; padding: 6px; font-family: monospace; cursor: pointer; box-sizing: border-box; }
+    input.combo:disabled { cursor: default; background: #f3f3f3; }
+    button { padding: 5px 10px; cursor: pointer; }
+    button:disabled { cursor: default; opacity: .5; }
+    .note { color: #666; font-size: 13px; }
+    #msg { color: #c44; min-height: 18px; }
   </style>
 </head>
 <body>
   <h2>Direction Switcher Settings</h2>
 
-  <label>
-    <input type="checkbox" id="enableShortcut">
-    <span>
-      Enable Ctrl+Shift shortcut
-      <small>Hover an element, then press Left Ctrl+Shift for LTR or Right Ctrl+Shift for RTL.</small>
-    </span>
-  </label>
+  <h3>Features and shortcuts</h3>
+  <div id="rows"></div>
 
-  <label>
+  <p class="note">
+    To change a shortcut, click its box and press the new key combination. Shortcuts need at least one of Ctrl, Alt, or Shift.
+  </p>
+  <p id="msg"></p>
+
+  <h3>Other</h3>
+  <div class="row">
     <input type="checkbox" id="allowTextAreas">
-    <span>
-      Allow changes in text areas and input fields
-      <small>Off by default, so typing areas are never affected by accident.</small>
-    </span>
-  </label>
+    <div>
+      <strong>Allow changes in text areas and input fields</strong>
+      <small>Off by default so typing areas are never affected by accident.</small>
+    </div>
+    <span></span>
+    <span></span>
+  </div>
 
   <script src="options.js"></script>
 </body>
